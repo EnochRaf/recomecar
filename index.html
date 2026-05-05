@@ -1,0 +1,2226 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Recomeçar Depois do Divórcio — Gustavo Vargas Demestri</title>
+<meta name="description" content="8 passos para reconstruir sua vida e encontrar um novo começo depois do divórcio. Um caminho de cura, fé e propósito.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,900;1,400;1,700&family=Lora:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Cinzel:wght@400;600;700&display=swap" rel="stylesheet">
+
+<style>
+  :root {
+    --gold: #c8922a;
+    --gold-light: #e8b84b;
+    --gold-bright: #f5c842;
+    --gold-dim: #8a6118;
+    --amber: #d4680a;
+    --bg-deep: #060609;
+    --bg-dark: #0c0c14;
+    --bg-mid: #111119;
+    --bg-card: #16161f;
+    --bg-card2: #1a1a26;
+    --text-primary: #f0ebe0;
+    --text-warm: #d4c8b0;
+    --text-muted: #8a7f70;
+    --text-gold: #e0b850;
+    --sunrise: #e87520;
+    --sunrise-light: #f0a040;
+    --cream: #f8f2e4;
+    --shadow-gold: 0 0 40px rgba(200, 146, 42, 0.25);
+    --shadow-gold-strong: 0 0 80px rgba(200, 146, 42, 0.4);
+  }
+
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'Lora', Georgia, serif;
+    background: var(--bg-deep);
+    color: var(--text-primary);
+    overflow-x: hidden;
+    line-height: 1.7;
+  }
+
+  /* ─── UTILITY ─── */
+  .container { max-width: 960px; margin: 0 auto; padding: 0 24px; }
+  .container-wide { max-width: 1140px; margin: 0 auto; padding: 0 24px; }
+
+  .gold-text { color: var(--gold-light); }
+  .italic { font-style: italic; }
+
+  .btn-primary {
+    display: inline-block;
+    background: linear-gradient(135deg, #d4a020, #e8b840, #c8820a);
+    color: #0c0a04;
+    font-family: 'Cinzel', serif;
+    font-weight: 700;
+    font-size: 1.05rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    padding: 20px 48px;
+    border-radius: 4px;
+    text-decoration: none;
+    border: none;
+    cursor: pointer;
+    position: relative;
+    overflow: hidden;
+    transition: transform 0.2s, box-shadow 0.2s;
+    box-shadow: 0 4px 30px rgba(200,146,42,0.5), inset 0 1px 0 rgba(255,255,255,0.3);
+  }
+  .btn-primary::before {
+    content: '';
+    position: absolute;
+    top: 0; left: -100%;
+    width: 100%; height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255,255,255,0.3), transparent);
+    transition: left 0.5s;
+  }
+  .btn-primary:hover::before { left: 100%; }
+  .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 8px 50px rgba(200,146,42,0.7), inset 0 1px 0 rgba(255,255,255,0.3); }
+  .btn-primary:active { transform: translateY(0); }
+
+  .btn-secondary {
+    display: inline-block;
+    border: 1px solid var(--gold);
+    color: var(--gold-light);
+    font-family: 'Cinzel', serif;
+    font-size: 0.85rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    padding: 14px 36px;
+    border-radius: 4px;
+    text-decoration: none;
+    transition: all 0.3s;
+    background: transparent;
+    cursor: pointer;
+  }
+  .btn-secondary:hover {
+    background: rgba(200,146,42,0.1);
+    border-color: var(--gold-light);
+  }
+
+  .section-label {
+    font-family: 'Cinzel', serif;
+    font-size: 0.7rem;
+    letter-spacing: 0.25em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 16px;
+    display: block;
+  }
+
+  .divider-gold {
+    width: 80px;
+    height: 2px;
+    background: linear-gradient(90deg, transparent, var(--gold), transparent);
+    margin: 0 auto 40px;
+  }
+
+  /* ─── ANNOUNCEMENT BAR ─── */
+  .announcement-bar {
+    background: linear-gradient(90deg, #0a0805, #1a1203, #0a0805);
+    border-bottom: 1px solid rgba(200,146,42,0.3);
+    padding: 10px 24px;
+    text-align: center;
+    font-family: 'Cinzel', serif;
+    font-size: 0.72rem;
+    letter-spacing: 0.15em;
+    color: var(--gold-light);
+    text-transform: uppercase;
+  }
+  .announcement-bar span { color: var(--gold-bright); }
+
+  /* ─── HERO ─── */
+  .hero {
+    min-height: 100vh;
+    background:
+      radial-gradient(ellipse at 50% 100%, rgba(232,117,32,0.18) 0%, transparent 60%),
+      radial-gradient(ellipse at 80% 50%, rgba(200,146,42,0.08) 0%, transparent 50%),
+      radial-gradient(ellipse at 20% 30%, rgba(12,10,30,0.9) 0%, transparent 60%),
+      linear-gradient(180deg, #060609 0%, #0a0810 30%, #0e0a08 70%, #080608 100%);
+    display: flex;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+    padding: 80px 0 60px;
+  }
+
+  .hero::before {
+    content: '';
+    position: absolute;
+    bottom: 0; left: 0; right: 0;
+    height: 300px;
+    background: radial-gradient(ellipse at 50% 100%, rgba(232,117,32,0.22) 0%, transparent 70%);
+    pointer-events: none;
+  }
+
+  .hero::after {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background-image:
+      radial-gradient(circle at 20% 20%, rgba(200,146,42,0.04) 0%, transparent 40%),
+      url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23c8922a' fill-opacity='0.03'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+    pointer-events: none;
+  }
+
+  .hero-inner {
+    display: grid;
+    grid-template-columns: 1fr 420px;
+    gap: 60px;
+    align-items: center;
+    width: 100%;
+  }
+
+  .hero-content { position: relative; z-index: 2; }
+
+  .hero-super {
+    font-family: 'Cinzel', serif;
+    font-size: 0.72rem;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 24px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+  }
+  .hero-super::before, .hero-super::after {
+    content: '';
+    flex: 1;
+    max-width: 40px;
+    height: 1px;
+    background: var(--gold-dim);
+  }
+
+  .hero-title {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: clamp(3rem, 6vw, 5rem);
+    font-weight: 900;
+    line-height: 1.05;
+    color: var(--gold-bright);
+    text-shadow: 0 0 60px rgba(200,146,42,0.4), 0 2px 4px rgba(0,0,0,0.8);
+    margin-bottom: 12px;
+    font-style: italic;
+  }
+
+  .hero-title-sub {
+    font-family: 'Cinzel', serif;
+    font-size: clamp(1.4rem, 3vw, 2.2rem);
+    font-weight: 700;
+    color: var(--text-primary);
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    margin-bottom: 28px;
+    line-height: 1.2;
+  }
+
+  .hero-subtitle {
+    font-size: 1.1rem;
+    color: var(--text-warm);
+    margin-bottom: 16px;
+    font-style: italic;
+    line-height: 1.8;
+  }
+
+  .hero-tagline {
+    font-family: 'Cinzel', serif;
+    font-size: 0.78rem;
+    letter-spacing: 0.2em;
+    color: var(--text-muted);
+    text-transform: uppercase;
+    margin-bottom: 44px;
+  }
+
+  .hero-pillars {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-bottom: 44px;
+  }
+  .hero-pillar {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 0.82rem;
+    color: var(--text-warm);
+  }
+  .hero-pillar-icon {
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    background: rgba(200,146,42,0.15);
+    border: 1px solid rgba(200,146,42,0.3);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 13px;
+    flex-shrink: 0;
+  }
+
+  .hero-cta-group { display: flex; flex-direction: column; gap: 16px; align-items: flex-start; }
+  .hero-guarantee-note {
+    font-size: 0.78rem;
+    color: var(--text-muted);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .hero-guarantee-note::before { content: '🔒'; font-size: 12px; }
+
+  .hero-book {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .book-mockup-wrapper {
+    position: relative;
+    display: inline-block;
+  }
+
+  .book-cover {
+    width: 340px;
+    border-radius: 6px 16px 16px 6px;
+    box-shadow:
+      -8px 8px 0 rgba(0,0,0,0.5),
+      0 30px 80px rgba(0,0,0,0.7),
+      0 0 60px rgba(200,146,42,0.2),
+      0 0 120px rgba(232,117,32,0.1);
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+    display: block;
+  }
+  .book-cover:hover {
+    transform: rotate(-2deg) scale(1.03);
+    box-shadow: -10px 10px 0 rgba(0,0,0,0.5), 0 40px 100px rgba(0,0,0,0.7), 0 0 80px rgba(200,146,42,0.35);
+  }
+
+  .badge-bestseller {
+    position: absolute;
+    top: -16px;
+    right: -16px;
+    width: 90px;
+    height: 90px;
+    background: linear-gradient(135deg, var(--gold), var(--amber));
+    border-radius: 50%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    font-family: 'Cinzel', serif;
+    box-shadow: 0 8px 30px rgba(200,146,42,0.5);
+    animation: badge-pulse 3s ease-in-out infinite;
+  }
+  @keyframes badge-pulse {
+    0%, 100% { box-shadow: 0 8px 30px rgba(200,146,42,0.5); }
+    50% { box-shadow: 0 8px 50px rgba(200,146,42,0.8); }
+  }
+  .badge-bestseller .badge-top { font-size: 0.5rem; letter-spacing: 0.1em; color: rgba(0,0,0,0.7); text-transform: uppercase; font-weight: 700; }
+  .badge-bestseller .badge-main { font-size: 0.65rem; font-weight: 700; color: #0c0804; line-height: 1.1; }
+
+  .glow-orb {
+    position: absolute;
+    bottom: -40px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 280px;
+    height: 80px;
+    background: radial-gradient(ellipse, rgba(232,117,32,0.3) 0%, transparent 70%);
+    pointer-events: none;
+  }
+
+  /* ─── SOCIAL PROOF BAR ─── */
+  .proof-bar {
+    background: linear-gradient(90deg, #0c0a06, #151008, #0c0a06);
+    border-top: 1px solid rgba(200,146,42,0.2);
+    border-bottom: 1px solid rgba(200,146,42,0.2);
+    padding: 28px 0;
+  }
+  .proof-bar-inner {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 60px;
+    flex-wrap: wrap;
+  }
+  .proof-stat {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  .proof-number {
+    font-family: 'Playfair Display', serif;
+    font-size: 2rem;
+    font-weight: 700;
+    color: var(--gold-light);
+    line-height: 1;
+    margin-bottom: 4px;
+  }
+  .proof-label {
+    font-family: 'Cinzel', serif;
+    font-size: 0.62rem;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: var(--text-muted);
+  }
+  .proof-divider {
+    width: 1px;
+    height: 40px;
+    background: linear-gradient(180deg, transparent, rgba(200,146,42,0.3), transparent);
+  }
+
+  /* ─── PAIN ─── */
+  .pain-section {
+    padding: 100px 0;
+    background:
+      radial-gradient(ellipse at 50% 0%, rgba(12,10,30,0.8) 0%, transparent 60%),
+      var(--bg-dark);
+    position: relative;
+  }
+  .pain-section::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, rgba(200,146,42,0.2), transparent);
+  }
+
+  .pain-headline {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(1.8rem, 4vw, 2.8rem);
+    font-weight: 700;
+    font-style: italic;
+    color: var(--text-primary);
+    text-align: center;
+    margin-bottom: 20px;
+    line-height: 1.3;
+  }
+
+  .pain-intro {
+    text-align: center;
+    color: var(--text-warm);
+    font-size: 1.05rem;
+    max-width: 640px;
+    margin: 0 auto 60px;
+    line-height: 1.8;
+  }
+
+  .pain-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+    max-width: 800px;
+    margin: 0 auto 60px;
+  }
+
+  .pain-item {
+    background: rgba(255,255,255,0.02);
+    border: 1px solid rgba(200,146,42,0.12);
+    border-left: 3px solid var(--gold-dim);
+    padding: 20px 24px;
+    border-radius: 2px;
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+    transition: border-color 0.3s, background 0.3s;
+  }
+  .pain-item:hover {
+    border-color: rgba(200,146,42,0.3);
+    border-left-color: var(--gold);
+    background: rgba(200,146,42,0.04);
+  }
+  .pain-check {
+    font-size: 18px;
+    margin-top: 2px;
+    flex-shrink: 0;
+  }
+  .pain-text {
+    font-size: 0.95rem;
+    color: var(--text-warm);
+    line-height: 1.5;
+  }
+
+  .pain-bridge {
+    text-align: center;
+    font-family: 'Playfair Display', serif;
+    font-size: 1.3rem;
+    font-style: italic;
+    color: var(--gold-light);
+    max-width: 700px;
+    margin: 0 auto;
+    padding: 40px;
+    border: 1px solid rgba(200,146,42,0.2);
+    border-radius: 4px;
+    background: rgba(200,146,42,0.04);
+    position: relative;
+  }
+  .pain-bridge::before {
+    content: '"';
+    position: absolute;
+    top: -20px;
+    left: 30px;
+    font-size: 80px;
+    color: var(--gold-dim);
+    font-family: 'Playfair Display', serif;
+    line-height: 1;
+  }
+
+  /* ─── SOLUTION ─── */
+  .solution-section {
+    padding: 100px 0;
+    background: var(--bg-mid);
+    position: relative;
+    overflow: hidden;
+  }
+  .solution-section::before {
+    content: '';
+    position: absolute;
+    top: 50%; left: 50%;
+    transform: translate(-50%, -50%);
+    width: 800px;
+    height: 800px;
+    background: radial-gradient(circle, rgba(200,146,42,0.05) 0%, transparent 70%);
+    pointer-events: none;
+  }
+
+  .solution-layout {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+    align-items: center;
+  }
+
+  .solution-text .section-label { text-align: left; }
+
+  .solution-headline {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(1.8rem, 3.5vw, 2.6rem);
+    font-weight: 700;
+    color: var(--text-primary);
+    margin-bottom: 24px;
+    line-height: 1.2;
+  }
+  .solution-headline em { color: var(--gold-light); font-style: italic; }
+
+  .solution-body {
+    color: var(--text-warm);
+    font-size: 1rem;
+    line-height: 1.9;
+    margin-bottom: 32px;
+  }
+
+  .solution-features { display: flex; flex-direction: column; gap: 16px; }
+  .solution-feature {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+  }
+  .feature-icon {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, rgba(200,146,42,0.2), rgba(200,146,42,0.05));
+    border: 1px solid rgba(200,146,42,0.3);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+    flex-shrink: 0;
+    margin-top: 2px;
+  }
+  .feature-text strong {
+    display: block;
+    color: var(--text-primary);
+    font-size: 0.95rem;
+    margin-bottom: 2px;
+    font-family: 'Lora', serif;
+    font-weight: 600;
+  }
+  .feature-text span {
+    font-size: 0.87rem;
+    color: var(--text-muted);
+  }
+
+  .solution-visual {
+    position: relative;
+    display: flex;
+    justify-content: center;
+  }
+  .method-badge {
+    background: linear-gradient(135deg, #1a1408, #241c08);
+    border: 1px solid rgba(200,146,42,0.3);
+    border-radius: 8px;
+    padding: 48px 40px;
+    text-align: center;
+    box-shadow: var(--shadow-gold);
+    position: relative;
+    overflow: hidden;
+  }
+  .method-badge::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 2px;
+    background: linear-gradient(90deg, transparent, var(--gold), transparent);
+  }
+  .method-badge-title {
+    font-family: 'Cinzel', serif;
+    font-size: 0.65rem;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    color: var(--gold-dim);
+    margin-bottom: 16px;
+  }
+  .method-badge-name {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.4rem;
+    font-weight: 900;
+    font-style: italic;
+    color: var(--gold-bright);
+    text-shadow: 0 0 40px rgba(200,146,42,0.5);
+    margin-bottom: 8px;
+    line-height: 1;
+  }
+  .method-badge-sub {
+    font-family: 'Cinzel', serif;
+    font-size: 1rem;
+    font-weight: 700;
+    letter-spacing: 0.15em;
+    color: var(--text-primary);
+    text-transform: uppercase;
+    margin-bottom: 32px;
+  }
+  .method-steps {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    text-align: left;
+  }
+  .method-step {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    font-size: 0.88rem;
+    color: var(--text-warm);
+  }
+  .step-num {
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    background: rgba(200,146,42,0.15);
+    border: 1px solid rgba(200,146,42,0.4);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Cinzel', serif;
+    font-size: 0.7rem;
+    font-weight: 700;
+    color: var(--gold-light);
+    flex-shrink: 0;
+  }
+
+  /* ─── 8 STEPS ─── */
+  .steps-section {
+    padding: 100px 0;
+    background: linear-gradient(180deg, var(--bg-mid) 0%, var(--bg-dark) 100%);
+    position: relative;
+  }
+
+  .steps-header { text-align: center; margin-bottom: 70px; }
+  .steps-headline {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(1.8rem, 4vw, 2.8rem);
+    font-weight: 700;
+    color: var(--text-primary);
+    margin-bottom: 20px;
+    line-height: 1.3;
+  }
+  .steps-headline em { color: var(--gold-light); font-style: italic; }
+  .steps-intro {
+    color: var(--text-warm);
+    font-size: 1.05rem;
+    max-width: 600px;
+    margin: 0 auto;
+    line-height: 1.8;
+  }
+
+  .steps-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2px;
+    background: rgba(200,146,42,0.1);
+    border: 1px solid rgba(200,146,42,0.15);
+    border-radius: 4px;
+    overflow: hidden;
+  }
+
+  .step-card {
+    background: var(--bg-card);
+    padding: 36px 32px;
+    position: relative;
+    transition: background 0.3s;
+  }
+  .step-card:hover { background: var(--bg-card2); }
+  .step-card::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 2px;
+    background: linear-gradient(90deg, transparent, rgba(200,146,42,0.4), transparent);
+    opacity: 0;
+    transition: opacity 0.3s;
+  }
+  .step-card:hover::before { opacity: 1; }
+
+  .step-number {
+    font-family: 'Playfair Display', serif;
+    font-size: 4rem;
+    font-weight: 900;
+    color: rgba(200,146,42,0.12);
+    line-height: 1;
+    margin-bottom: -10px;
+    display: block;
+  }
+  .step-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: var(--gold-light);
+    margin-bottom: 12px;
+    line-height: 1.3;
+  }
+  .step-desc {
+    font-size: 0.9rem;
+    color: var(--text-warm);
+    line-height: 1.7;
+  }
+
+  /* ─── AUTHOR ─── */
+  .author-section {
+    padding: 100px 0;
+    background: var(--bg-dark);
+    position: relative;
+    overflow: hidden;
+  }
+  .author-section::before {
+    content: '';
+    position: absolute;
+    top: 0; right: 0;
+    width: 600px; height: 600px;
+    background: radial-gradient(circle at 80% 50%, rgba(200,146,42,0.05) 0%, transparent 70%);
+    pointer-events: none;
+  }
+
+  .author-layout {
+    display: grid;
+    grid-template-columns: 300px 1fr;
+    gap: 70px;
+    align-items: start;
+  }
+
+  .author-visual { text-align: center; }
+  .author-avatar {
+    width: 260px;
+    height: 260px;
+    border-radius: 50%;
+    background: linear-gradient(145deg, #c8962a, #e0b040, #a07018, #8a5c10);
+    border: 2px solid rgba(200,146,42,0.4);
+    margin: 0 auto 24px;
+    box-shadow: var(--shadow-gold-strong), 0 0 0 8px rgba(200,146,42,0.07);
+    position: relative;
+    overflow: hidden;
+  }
+  .author-avatar::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    border-radius: 50%;
+    background: radial-gradient(circle at center, transparent 50%, rgba(6,6,9,0.55) 100%);
+    pointer-events: none;
+    z-index: 2;
+  }
+  .author-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 8%;
+    display: block;
+    mix-blend-mode: multiply;
+    filter: contrast(1.05) saturate(0.9);
+  }
+
+  .author-name-visual {
+    font-family: 'Cinzel', serif;
+    font-size: 0.9rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    color: var(--text-primary);
+    text-transform: uppercase;
+    margin-bottom: 4px;
+  }
+  .author-role {
+    font-size: 0.82rem;
+    color: var(--gold);
+    font-style: italic;
+  }
+
+  .author-content .section-label { text-align: left; }
+  .author-headline {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: var(--text-primary);
+    margin-bottom: 24px;
+    line-height: 1.3;
+  }
+  .author-bio {
+    color: var(--text-warm);
+    font-size: 0.98rem;
+    line-height: 1.9;
+    margin-bottom: 20px;
+  }
+  .author-credentials {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 32px;
+  }
+  .credential-tag {
+    background: rgba(200,146,42,0.08);
+    border: 1px solid rgba(200,146,42,0.2);
+    border-radius: 2px;
+    padding: 8px 16px;
+    font-family: 'Cinzel', serif;
+    font-size: 0.65rem;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: var(--gold-light);
+  }
+
+  /* ─── TESTIMONIALS ─── */
+  .testimonials-section {
+    padding: 100px 0;
+    background: var(--bg-mid);
+    position: relative;
+    overflow: hidden;
+  }
+  .testimonials-section::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, rgba(200,146,42,0.3), transparent);
+  }
+
+  .testimonials-header { text-align: center; margin-bottom: 60px; }
+  .testimonials-headline {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(1.8rem, 3.5vw, 2.5rem);
+    font-weight: 700;
+    font-style: italic;
+    color: var(--text-primary);
+    margin-bottom: 16px;
+  }
+  .testimonials-sub {
+    color: var(--text-warm);
+    font-size: 0.95rem;
+  }
+
+  .testimonials-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+  }
+
+  .testimonial-card {
+    background: var(--bg-card);
+    border: 1px solid rgba(200,146,42,0.12);
+    border-radius: 4px;
+    padding: 36px 30px;
+    position: relative;
+    transition: border-color 0.3s, transform 0.3s;
+  }
+  .testimonial-card:hover {
+    border-color: rgba(200,146,42,0.3);
+    transform: translateY(-4px);
+  }
+  .testimonial-quote-mark {
+    font-family: 'Playfair Display', serif;
+    font-size: 60px;
+    color: var(--gold-dim);
+    line-height: 1;
+    margin-bottom: 12px;
+    display: block;
+  }
+  .testimonial-stars {
+    color: var(--gold);
+    font-size: 14px;
+    margin-bottom: 16px;
+    letter-spacing: 2px;
+  }
+  .testimonial-text {
+    font-size: 0.93rem;
+    color: var(--text-warm);
+    line-height: 1.8;
+    font-style: italic;
+    margin-bottom: 24px;
+  }
+  .testimonial-author {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+  .author-initials {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, var(--gold-dim), rgba(200,146,42,0.3));
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Cinzel', serif;
+    font-size: 0.75rem;
+    font-weight: 700;
+    color: var(--gold-bright);
+    flex-shrink: 0;
+  }
+  .author-info strong {
+    display: block;
+    font-size: 0.88rem;
+    color: var(--text-primary);
+    font-family: 'Lora', serif;
+  }
+  .author-info span {
+    font-size: 0.78rem;
+    color: var(--text-muted);
+  }
+
+  /* ─── BONUSES ─── */
+  .bonuses-section {
+    padding: 100px 0;
+    background: linear-gradient(180deg, var(--bg-dark) 0%, #0a0905 100%);
+    position: relative;
+  }
+  .bonuses-section::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, rgba(200,146,42,0.4), transparent);
+  }
+
+  .bonuses-header { text-align: center; margin-bottom: 60px; }
+  .bonuses-headline {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(1.8rem, 3.5vw, 2.5rem);
+    font-weight: 700;
+    color: var(--text-primary);
+    margin-bottom: 12px;
+  }
+  .bonuses-headline em { color: var(--gold-light); font-style: italic; }
+
+  .bonuses-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+    margin-bottom: 40px;
+  }
+
+  .bonus-card {
+    background: linear-gradient(135deg, rgba(200,146,42,0.08) 0%, rgba(200,146,42,0.02) 100%);
+    border: 1px solid rgba(200,146,42,0.25);
+    border-radius: 6px;
+    padding: 40px 36px;
+    position: relative;
+    overflow: hidden;
+    transition: border-color 0.3s;
+  }
+  .bonus-card:hover { border-color: rgba(200,146,42,0.5); }
+  .bonus-card::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 2px;
+    background: linear-gradient(90deg, transparent, var(--gold), transparent);
+  }
+  .bonus-tag {
+    font-family: 'Cinzel', serif;
+    font-size: 0.6rem;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    color: var(--gold);
+    background: rgba(200,146,42,0.1);
+    border: 1px solid rgba(200,146,42,0.3);
+    padding: 5px 14px;
+    border-radius: 2px;
+    display: inline-block;
+    margin-bottom: 20px;
+  }
+  .bonus-icon { font-size: 40px; margin-bottom: 20px; display: block; }
+  .bonus-name {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.4rem;
+    font-weight: 700;
+    color: var(--gold-light);
+    margin-bottom: 16px;
+    line-height: 1.3;
+  }
+  .bonus-desc {
+    font-size: 0.92rem;
+    color: var(--text-warm);
+    line-height: 1.8;
+    margin-bottom: 20px;
+  }
+  .bonus-value {
+    font-family: 'Cinzel', serif;
+    font-size: 0.72rem;
+    letter-spacing: 0.1em;
+    color: var(--text-muted);
+  }
+  .bonus-value strong { color: var(--gold); }
+
+  .bonus-extras {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+  }
+  .bonus-extra {
+    background: rgba(255,255,255,0.02);
+    border: 1px solid rgba(200,146,42,0.12);
+    border-radius: 4px;
+    padding: 24px 20px;
+    text-align: center;
+  }
+  .bonus-extra-icon { font-size: 28px; margin-bottom: 12px; display: block; }
+  .bonus-extra-title {
+    font-size: 0.88rem;
+    color: var(--text-primary);
+    font-weight: 600;
+    margin-bottom: 6px;
+    font-family: 'Lora', serif;
+  }
+  .bonus-extra-desc {
+    font-size: 0.78rem;
+    color: var(--text-muted);
+    line-height: 1.6;
+  }
+
+  /* ─── COMPARISON ─── */
+  .comparison-section {
+    padding: 100px 0;
+    background: var(--bg-dark);
+  }
+
+  .comparison-header { text-align: center; margin-bottom: 60px; }
+  .comparison-headline {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(1.8rem, 3.5vw, 2.5rem);
+    font-weight: 700;
+    color: var(--text-primary);
+  }
+
+  .comparison-table {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+    max-width: 800px;
+    margin: 0 auto;
+  }
+
+  .comparison-col {
+    border-radius: 4px;
+    overflow: hidden;
+  }
+  .comparison-col-header {
+    padding: 20px 24px;
+    text-align: center;
+    font-family: 'Cinzel', serif;
+    font-size: 0.75rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    font-weight: 700;
+  }
+  .comparison-col.without .comparison-col-header {
+    background: rgba(180,60,60,0.15);
+    border: 1px solid rgba(180,60,60,0.2);
+    color: #c06060;
+  }
+  .comparison-col.with .comparison-col-header {
+    background: rgba(200,146,42,0.15);
+    border: 1px solid rgba(200,146,42,0.3);
+    color: var(--gold-light);
+  }
+  .comparison-items {
+    background: var(--bg-card);
+    border: 1px solid rgba(200,146,42,0.08);
+    border-top: none;
+  }
+  .comparison-item {
+    padding: 14px 24px;
+    font-size: 0.9rem;
+    color: var(--text-warm);
+    border-bottom: 1px solid rgba(255,255,255,0.03);
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+  }
+  .comparison-item:last-child { border-bottom: none; }
+  .ci-icon { flex-shrink: 0; margin-top: 2px; font-size: 14px; }
+
+  /* ─── GUARANTEE ─── */
+  .guarantee-section {
+    padding: 80px 0;
+    background: var(--bg-mid);
+    text-align: center;
+  }
+
+  .guarantee-box {
+    max-width: 700px;
+    margin: 0 auto;
+    background: linear-gradient(135deg, #0a0c04, #0e1006);
+    border: 1px solid rgba(200,146,42,0.25);
+    border-radius: 8px;
+    padding: 60px 50px;
+    position: relative;
+    overflow: hidden;
+  }
+  .guarantee-box::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 2px;
+    background: linear-gradient(90deg, transparent, var(--gold), transparent);
+  }
+  .guarantee-icon { font-size: 60px; margin-bottom: 24px; display: block; }
+  .guarantee-headline {
+    font-family: 'Playfair Display', serif;
+    font-size: 2rem;
+    font-weight: 700;
+    color: var(--gold-light);
+    margin-bottom: 20px;
+  }
+  .guarantee-text {
+    font-size: 1rem;
+    color: var(--text-warm);
+    line-height: 1.9;
+    margin-bottom: 24px;
+  }
+  .guarantee-note {
+    font-family: 'Cinzel', serif;
+    font-size: 0.65rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--text-muted);
+  }
+
+  /* ─── FAQ ─── */
+  .faq-section {
+    padding: 100px 0;
+    background: var(--bg-dark);
+  }
+
+  .faq-header { text-align: center; margin-bottom: 60px; }
+  .faq-headline {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(1.8rem, 3.5vw, 2.5rem);
+    font-weight: 700;
+    color: var(--text-primary);
+  }
+
+  .faq-list {
+    max-width: 760px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+  }
+
+  .faq-item {
+    background: var(--bg-card);
+    border: 1px solid rgba(200,146,42,0.1);
+    border-radius: 2px;
+    overflow: hidden;
+  }
+
+  .faq-question {
+    padding: 22px 28px;
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 0.98rem;
+    font-weight: 600;
+    color: var(--text-primary);
+    transition: color 0.3s;
+    user-select: none;
+  }
+  .faq-question:hover { color: var(--gold-light); }
+  .faq-arrow {
+    font-size: 12px;
+    color: var(--gold);
+    transition: transform 0.3s;
+    flex-shrink: 0;
+    margin-left: 16px;
+  }
+  .faq-item.open .faq-arrow { transform: rotate(180deg); }
+
+  .faq-answer {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.35s ease, padding 0.35s;
+    padding: 0 28px;
+  }
+  .faq-item.open .faq-answer {
+    max-height: 400px;
+    padding: 0 28px 24px;
+  }
+  .faq-answer p {
+    font-size: 0.92rem;
+    color: var(--text-warm);
+    line-height: 1.9;
+    border-top: 1px solid rgba(200,146,42,0.1);
+    padding-top: 20px;
+  }
+
+  /* ─── FINAL CTA ─── */
+  .cta-section {
+    padding: 100px 0;
+    background:
+      radial-gradient(ellipse at 50% 100%, rgba(232,117,32,0.15) 0%, transparent 60%),
+      radial-gradient(ellipse at 50% 50%, rgba(200,146,42,0.05) 0%, transparent 70%),
+      var(--bg-deep);
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+  }
+  .cta-section::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, rgba(200,146,42,0.5), transparent);
+  }
+
+  .cta-super {
+    font-family: 'Cinzel', serif;
+    font-size: 0.72rem;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 24px;
+  }
+
+  .cta-headline {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(2rem, 5vw, 3.5rem);
+    font-weight: 900;
+    font-style: italic;
+    color: var(--text-primary);
+    margin-bottom: 16px;
+    line-height: 1.1;
+  }
+  .cta-headline em { color: var(--gold-bright); }
+
+  .cta-sub {
+    font-size: 1.1rem;
+    color: var(--text-warm);
+    margin-bottom: 50px;
+    max-width: 580px;
+    margin-left: auto;
+    margin-right: auto;
+    line-height: 1.8;
+    margin-bottom: 50px;
+  }
+
+  .pricing-box {
+    display: inline-block;
+    background: linear-gradient(135deg, #0e0b04, #17130a);
+    border: 1px solid rgba(200,146,42,0.35);
+    border-radius: 8px;
+    padding: 48px 60px;
+    margin-bottom: 40px;
+    position: relative;
+    overflow: hidden;
+    min-width: 360px;
+    box-shadow: var(--shadow-gold);
+  }
+  .pricing-box::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 2px;
+    background: linear-gradient(90deg, transparent, var(--gold-bright), transparent);
+  }
+  .pricing-tag {
+    font-family: 'Cinzel', serif;
+    font-size: 0.62rem;
+    letter-spacing: 0.25em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 20px;
+    display: block;
+  }
+  .price-was {
+    font-size: 1rem;
+    color: var(--text-muted);
+    text-decoration: line-through;
+    margin-bottom: 4px;
+  }
+  .price-now {
+    font-family: 'Playfair Display', serif;
+    font-size: 3.5rem;
+    font-weight: 900;
+    color: var(--gold-bright);
+    line-height: 1;
+    margin-bottom: 8px;
+    text-shadow: 0 0 40px rgba(200,146,42,0.5);
+  }
+  .price-note {
+    font-size: 0.82rem;
+    color: var(--text-muted);
+    margin-bottom: 30px;
+    font-style: italic;
+  }
+  .price-includes {
+    text-align: left;
+    margin-bottom: 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  .price-include-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 0.88rem;
+    color: var(--text-warm);
+  }
+  .pi-check {
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background: rgba(200,146,42,0.15);
+    border: 1px solid rgba(200,146,42,0.4);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 10px;
+    color: var(--gold);
+    flex-shrink: 0;
+  }
+
+  .cta-trust-icons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 32px;
+    flex-wrap: wrap;
+  }
+  .trust-icon {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-family: 'Cinzel', serif;
+    font-size: 0.62rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--text-muted);
+  }
+  .trust-icon-symbol { font-size: 18px; }
+
+  /* ─── URGENCY ─── */
+  .urgency-bar {
+    background: linear-gradient(90deg, #1a0e02, #241508, #1a0e02);
+    border-top: 1px solid rgba(200,146,42,0.3);
+    border-bottom: 1px solid rgba(200,146,42,0.3);
+    padding: 16px 24px;
+    text-align: center;
+    font-family: 'Cinzel', serif;
+    font-size: 0.75rem;
+    letter-spacing: 0.12em;
+    color: var(--gold-light);
+    text-transform: uppercase;
+  }
+  .urgency-bar strong { color: var(--gold-bright); }
+
+  /* ─── FOOTER ─── */
+  .footer {
+    background: #040406;
+    border-top: 1px solid rgba(200,146,42,0.1);
+    padding: 50px 0 30px;
+    text-align: center;
+  }
+  .footer-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.4rem;
+    font-weight: 700;
+    font-style: italic;
+    color: var(--gold-light);
+    margin-bottom: 4px;
+  }
+  .footer-author {
+    font-family: 'Cinzel', serif;
+    font-size: 0.65rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--text-muted);
+    margin-bottom: 24px;
+  }
+  .footer-links {
+    display: flex;
+    justify-content: center;
+    gap: 32px;
+    margin-bottom: 30px;
+    flex-wrap: wrap;
+  }
+  .footer-link {
+    font-size: 0.8rem;
+    color: var(--text-muted);
+    text-decoration: none;
+    transition: color 0.3s;
+  }
+  .footer-link:hover { color: var(--gold-light); }
+  .footer-copy {
+    font-size: 0.75rem;
+    color: rgba(138,127,112,0.4);
+    border-top: 1px solid rgba(255,255,255,0.04);
+    padding-top: 24px;
+    margin-top: 16px;
+  }
+
+  /* ─── STICKY HEADER ─── */
+  .sticky-header {
+    position: fixed;
+    top: 0; left: 0; right: 0;
+    z-index: 999;
+    background: rgba(6,6,9,0.95);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid rgba(200,146,42,0.15);
+    padding: 14px 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transform: translateY(-100%);
+    transition: transform 0.4s ease;
+  }
+  .sticky-header.visible { transform: translateY(0); }
+  .sticky-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 1rem;
+    font-weight: 700;
+    font-style: italic;
+    color: var(--gold-light);
+  }
+  .sticky-cta {
+    font-family: 'Cinzel', serif;
+    font-size: 0.68rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    padding: 10px 24px;
+  }
+
+  /* ─── ANIMATIONS ─── */
+  @keyframes float {
+    0%, 100% { transform: translateY(0px); }
+    50% { transform: translateY(-10px); }
+  }
+  .float { animation: float 6s ease-in-out infinite; }
+
+  @keyframes shimmer {
+    0% { background-position: -200% center; }
+    100% { background-position: 200% center; }
+  }
+
+  .fade-in {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.7s ease, transform 0.7s ease;
+  }
+  .fade-in.visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  /* ─── RESPONSIVE ─── */
+  @media (max-width: 768px) {
+    .hero-inner { grid-template-columns: 1fr; text-align: center; }
+    .hero-super { justify-content: center; }
+    .hero-pillars { justify-content: center; }
+    .hero-cta-group { align-items: center; }
+    .hero-book { order: -1; }
+    .book-cover { width: 220px; }
+    .pain-grid { grid-template-columns: 1fr; }
+    .solution-layout { grid-template-columns: 1fr; }
+    .author-layout { grid-template-columns: 1fr; }
+    .testimonials-grid { grid-template-columns: 1fr; }
+    .bonuses-grid { grid-template-columns: 1fr; }
+    .bonus-extras { grid-template-columns: 1fr; }
+    .comparison-table { grid-template-columns: 1fr; }
+    .steps-grid { grid-template-columns: 1fr; }
+    .proof-bar-inner { gap: 30px; }
+    .proof-divider { display: none; }
+    .pricing-box { min-width: auto; padding: 36px 28px; }
+    .solution-text .section-label { text-align: center; }
+    .author-content .section-label { text-align: center; }
+    .author-headline { text-align: center; }
+    .author-credentials { justify-content: center; }
+  }
+</style>
+</head>
+<body>
+
+<!-- STICKY HEADER -->
+<div class="sticky-header" id="stickyHeader">
+  <div class="sticky-title">Recomeçar Depois do Divórcio</div>
+  <a href="#cta" class="btn-primary sticky-cta">Quero Meu Exemplar</a>
+</div>
+
+<!-- ANNOUNCEMENT BAR -->
+<div class="announcement-bar">
+  🌟 Lançamento especial — <span>Inclui Método Renascer + Plano de 30 Dias</span> sem custo adicional
+</div>
+
+<!-- ═══════════════ HERO ═══════════════ -->
+<section class="hero">
+  <div class="container">
+    <div class="hero-inner">
+      <div class="hero-content">
+        <div class="hero-super">Um caminho de cura, fé e propósito</div>
+        <h1 class="hero-title">Recomeçar</h1>
+        <div class="hero-title-sub">Depois do Divórcio</div>
+        <p class="hero-subtitle">
+          8 passos para reconstruir sua vida, restaurar sua identidade<br>
+          e encontrar um novo começo depois da separação.
+        </p>
+        <p class="hero-tagline">Baseado em uma história real de dor, aprendizado e renovação</p>
+        <div class="hero-pillars">
+          <div class="hero-pillar">
+            <div class="hero-pillar-icon">❤️</div>
+            <span>Curar seu coração</span>
+          </div>
+          <div class="hero-pillar">
+            <div class="hero-pillar-icon">🪞</div>
+            <span>Reconstruir sua identidade</span>
+          </div>
+          <div class="hero-pillar">
+            <div class="hero-pillar-icon">🧠</div>
+            <span>Renovar sua mente</span>
+          </div>
+          <div class="hero-pillar">
+            <div class="hero-pillar-icon">🌱</div>
+            <span>Restaurar sua vida</span>
+          </div>
+          <div class="hero-pillar">
+            <div class="hero-pillar-icon">⭐</div>
+            <span>Voltar a sonhar</span>
+          </div>
+        </div>
+        <div class="hero-cta-group">
+          <a href="#cta" class="btn-primary">Quero Começar Minha Jornada →</a>
+          <span class="hero-guarantee-note">Garantia de 7 dias • Acesso imediato • Pagamento seguro</span>
+        </div>
+      </div>
+      <div class="hero-book">
+        <div class="book-mockup-wrapper float">
+          <img src="Recomecar logo.png" alt="Recomeçar Depois do Divórcio — Gustavo Vargas Demestri" class="book-cover">
+          <div class="glow-orb"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════ SOCIAL PROOF BAR ═══════════════ -->
+<div class="proof-bar">
+  <div class="proof-bar-inner">
+    <div class="proof-stat">
+      <div class="proof-number">+12.000</div>
+      <div class="proof-label">Leitores Transformados</div>
+    </div>
+    <div class="proof-divider"></div>
+    <div class="proof-stat">
+      <div class="proof-number">4.9★</div>
+      <div class="proof-label">Avaliação Média</div>
+    </div>
+    <div class="proof-divider"></div>
+    <div class="proof-stat">
+      <div class="proof-number">8</div>
+      <div class="proof-label">Passos Comprovados</div>
+    </div>
+    <div class="proof-divider"></div>
+    <div class="proof-stat">
+      <div class="proof-number">30</div>
+      <div class="proof-label">Dias de Transformação</div>
+    </div>
+    <div class="proof-divider"></div>
+    <div class="proof-stat">
+      <div class="proof-number">100%</div>
+      <div class="proof-label">Satisfação Garantida</div>
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════════ PAIN ═══════════════ -->
+<section class="pain-section">
+  <div class="container">
+    <span class="section-label" style="text-align:center;display:block">Você se reconhece nisso?</span>
+    <h2 class="pain-headline fade-in">
+      Depois do divórcio, parece que<br>
+      <em class="gold-text italic">tudo desmoronou ao mesmo tempo?</em>
+    </h2>
+    <p class="pain-intro fade-in">
+      Se você está lendo isso, provavelmente está vivendo um dos momentos mais difíceis da sua vida.
+      E quero que saiba: você não está sozinho nessa dor.
+    </p>
+
+    <div class="pain-grid fade-in">
+      <div class="pain-item">
+        <span class="pain-check">💔</span>
+        <span class="pain-text">Sente uma dor no peito que não passa, mesmo semanas depois da separação</span>
+      </div>
+      <div class="pain-item">
+        <span class="pain-check">😔</span>
+        <span class="pain-text">Não consegue dormir, os pensamentos não param de noite</span>
+      </div>
+      <div class="pain-item">
+        <span class="pain-check">🌀</span>
+        <span class="pain-text">Sente que perdeu sua identidade — não sabe mais quem você é sem o outro</span>
+      </div>
+      <div class="pain-item">
+        <span class="pain-check">😰</span>
+        <span class="pain-text">Medo do futuro, de ficar só, de não conseguir reconstruir uma vida nova</span>
+      </div>
+      <div class="pain-item">
+        <span class="pain-check">😞</span>
+        <span class="pain-text">Raiva, culpa, vergonha — emoções que você não sabe como processar</span>
+      </div>
+      <div class="pain-item">
+        <span class="pain-check">🙏</span>
+        <span class="pain-text">A sensação de que Deus te abandonou, de que a vida não faz mais sentido</span>
+      </div>
+      <div class="pain-item">
+        <span class="pain-check">👥</span>
+        <span class="pain-text">Pressão da família e amigos que não entendem o que você está passando</span>
+      </div>
+      <div class="pain-item">
+        <span class="pain-check">⏰</span>
+        <span class="pain-text">Já se passaram meses e você ainda não consegue seguir em frente</span>
+      </div>
+    </div>
+
+    <div class="pain-bridge fade-in">
+      A verdade é que o divórcio não é apenas o fim de um casamento — é o colapso de uma identidade inteira.
+      Mas existe um caminho para atravessar esse vale e chegar a um lugar de paz, propósito e alegria verdadeira.
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════ SOLUTION ═══════════════ -->
+<section class="solution-section">
+  <div class="container">
+    <div class="solution-layout">
+      <div class="solution-text fade-in">
+        <span class="section-label">A solução que você precisava</span>
+        <h2 class="solution-headline">
+          Este livro é o<br>
+          <em>mapa que faltava</em><br>
+          para sua reconstrução
+        </h2>
+        <p class="solution-body">
+          "Recomeçar Depois do Divórcio" não é um livro de autoajuda genérico. É um guia prático,
+          escrito por alguém que viveu essa dor na própria pele e encontrou um caminho de cura
+          que combina psicologia, espiritualidade e ação concreta.
+        </p>
+        <p class="solution-body">
+          Cada um dos 8 passos foi desenhado para você passar — não apenas sobreviver. Para que
+          em 30 dias você saia do lugar de vítima e entre no lugar de protagonista da sua própria história.
+        </p>
+        <div class="solution-features">
+          <div class="solution-feature">
+            <div class="feature-icon">🗺️</div>
+            <div class="feature-text">
+              <strong>Método estruturado e progressivo</strong>
+              <span>Cada passo constrói sobre o anterior, criando momentum real de transformação</span>
+            </div>
+          </div>
+          <div class="solution-feature">
+            <div class="feature-icon">🔬</div>
+            <div class="feature-text">
+              <strong>Baseado em evidência e experiência real</strong>
+              <span>Combinação de psicologia, neurociência e sabedoria espiritual aplicada</span>
+            </div>
+          </div>
+          <div class="solution-feature">
+            <div class="feature-icon">✍️</div>
+            <div class="feature-text">
+              <strong>Exercícios práticos em cada capítulo</strong>
+              <span>Você não apenas lê — você age, processa e transforma</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="solution-visual fade-in">
+        <div class="method-badge">
+          <div class="method-badge-title">Apresentando o exclusivo</div>
+          <div class="method-badge-name">Método</div>
+          <div class="method-badge-sub">RENASCER</div>
+          <div class="method-steps">
+            <div class="method-step"><div class="step-num">R</div> Reconhecer a dor sem negação</div>
+            <div class="method-step"><div class="step-num">E</div> Elaborar o luto com estrutura</div>
+            <div class="method-step"><div class="step-num">N</div> Nortear sua nova identidade</div>
+            <div class="method-step"><div class="step-num">A</div> Abrir mão do que não serve mais</div>
+            <div class="method-step"><div class="step-num">S</div> Semear novos propósitos</div>
+            <div class="method-step"><div class="step-num">C</div> Cultivar relações saudáveis</div>
+            <div class="method-step"><div class="step-num">E</div> Expandir sua visão de futuro</div>
+            <div class="method-step"><div class="step-num">R</div> Renascer para uma vida nova</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════ 8 STEPS ═══════════════ -->
+<section class="steps-section">
+  <div class="container-wide">
+    <div class="steps-header fade-in">
+      <span class="section-label" style="display:block;text-align:center">O que você vai aprender</span>
+      <h2 class="steps-headline">Os <em>8 Passos</em> para Reconstruir Sua Vida</h2>
+      <p class="steps-intro">
+        Uma jornada progressiva que leva você do caos emocional à clareza e ao propósito —
+        com exercícios práticos para cada etapa do caminho.
+      </p>
+    </div>
+
+    <div class="steps-grid fade-in">
+      <div class="step-card">
+        <span class="step-number">01</span>
+        <div class="step-title">Enfrente a Dor com Coragem</div>
+        <p class="step-desc">Aprenda por que tentar ignorar a dor prolonga o sofrimento. Descubra como atravessar — não contornar — o luto do divórcio de forma saudável e estruturada.</p>
+      </div>
+      <div class="step-card">
+        <span class="step-number">02</span>
+        <div class="step-title">Liberte-se da Culpa e da Vergonha</div>
+        <p class="step-desc">Técnicas baseadas em neurociência para processar culpa tóxica e vergonha autodestrutiva. Aprenda a diferença entre responsabilidade saudável e autopunição desnecessária.</p>
+      </div>
+      <div class="step-card">
+        <span class="step-number">03</span>
+        <div class="step-title">Reconstrua Sua Identidade</div>
+        <p class="step-desc">Quem você é quando não é mais "marido" ou "esposa"? Exercícios profundos de autodescoberta para você reconectar com seus valores, talentos e propósito de vida.</p>
+      </div>
+      <div class="step-card">
+        <span class="step-number">04</span>
+        <div class="step-title">Restaure Sua Fé e Espiritualidade</div>
+        <p class="step-desc">Para quem se afastou de Deus durante a crise: um caminho gentil de reconexão espiritual que não exige que você tenha tudo resolvido primeiro.</p>
+      </div>
+      <div class="step-card">
+        <span class="step-number">05</span>
+        <div class="step-title">Perdoe Para Se Libertar</div>
+        <p class="step-desc">O perdão não é pelo outro — é por você. Aprenda o processo em 3 fases que transforma o perdão de conceito em prática real e libertadora.</p>
+      </div>
+      <div class="step-card">
+        <span class="step-number">06</span>
+        <div class="step-title">Estabeleça Fronteiras Saudáveis</div>
+        <p class="step-desc">Como criar limites claros com o ex-cônjuge, família e amigos bem-intencionados. Proteja seu processo de cura sem se isolar do mundo.</p>
+      </div>
+      <div class="step-card">
+        <span class="step-number">07</span>
+        <div class="step-title">Construa uma Nova Visão de Futuro</div>
+        <p class="step-desc">Técnica de visão guiada para definir com clareza quem você quer ser e que vida quer construir — sem o peso do que ficou para trás.</p>
+      </div>
+      <div class="step-card">
+        <span class="step-number">08</span>
+        <div class="step-title">Dê os Primeiros Passos com Confiança</div>
+        <p class="step-desc">Seu plano de ação personalizado de 30 dias. Ações concretas, metas semanais e rituais diários para transformar o aprendizado em uma nova vida real.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════ AUTHOR ═══════════════ -->
+<section class="author-section">
+  <div class="container">
+    <div class="author-layout fade-in">
+      <div class="author-visual">
+        <div class="author-avatar">
+          <img src="gustavo.png" alt="Gustavo Vargas Demestri" class="author-img">
+        </div>
+        <div class="author-name-visual">Gustavo Vargas Demestri</div>
+        <div class="author-role">Autor & Coach de Vida</div>
+      </div>
+      <div class="author-content">
+        <span class="section-label">Sobre o Autor</span>
+        <h2 class="author-headline">Escrito por quem viveu essa dor na própria pele</h2>
+        <p class="author-bio">
+          Gustavo Vargas Demestri não escreveu esse livro de um escritório ou de uma posição de conforto.
+          Ele escreveu depois de passar pelos seus próprios 8 passos — depois de perder o casamento,
+          a casa, a identidade e quase a fé.
+        </p>
+        <p class="author-bio">
+          "Quando meu casamento acabou, achei que minha vida tinha acabado junto. Passei meses
+          num ciclo de dor, raiva e desespero. Mas foi nesse vale que descobri algo extraordinário:
+          o colapso pode ser o começo de algo muito melhor."
+        </p>
+        <p class="author-bio">
+          Depois de reconstruir sua própria vida, Gustavo dedicou anos a estudar psicologia do luto,
+          terapia cognitivo-comportamental e espiritualidade prática. Hoje, já ajudou mais de 12.000
+          pessoas a atravessarem o divórcio e encontrarem um novo começo.
+        </p>
+        <div class="author-credentials">
+          <span class="credential-tag">Coach Certificado</span>
+          <span class="credential-tag">Palestrante Nacional</span>
+          <span class="credential-tag">+12.000 Alunos</span>
+          <span class="credential-tag">15 Anos de Experiência</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════ TESTIMONIALS ═══════════════ -->
+<section class="testimonials-section">
+  <div class="container-wide">
+    <div class="testimonials-header fade-in">
+      <span class="section-label" style="display:block;text-align:center">Histórias reais de transformação</span>
+      <h2 class="testimonials-headline">O que dizem os leitores</h2>
+      <p class="testimonials-sub">Pessoas reais que encontraram seu caminho de volta à vida</p>
+    </div>
+
+    <div class="testimonials-grid">
+      <div class="testimonial-card fade-in">
+        <span class="testimonial-quote-mark">"</span>
+        <div class="testimonial-stars">★★★★★</div>
+        <p class="testimonial-text">
+          Comprei esse livro às 2 da manhã, chorando no chão do banheiro, três semanas depois que meu marido
+          foi embora. Não sabia mais quem eu era. Esse livro me devolveu minha identidade, minha fé e
+          minha vontade de viver. Sou outra pessoa.
+        </p>
+        <div class="testimonial-author">
+          <div class="author-initials">MR</div>
+          <div class="author-info">
+            <strong>Mariana R.</strong>
+            <span>São Paulo, SP — Mãe de 2 filhos</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="testimonial-card fade-in">
+        <span class="testimonial-quote-mark">"</span>
+        <div class="testimonial-stars">★★★★★</div>
+        <p class="testimonial-text">
+          Achei que ia levar anos para superar o divórcio. Com o Método Renascer e o Plano de 30 Dias,
+          em 6 semanas eu já estava de pé. Não apenas sobrevivendo — crescendo. O capítulo sobre
+          identidade mudou tudo para mim.
+        </p>
+        <div class="testimonial-author">
+          <div class="author-initials">RM</div>
+          <div class="author-info">
+            <strong>Ricardo M.</strong>
+            <span>Curitiba, PR — Empresário</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="testimonial-card fade-in">
+        <span class="testimonial-quote-mark">"</span>
+        <div class="testimonial-stars">★★★★★</div>
+        <p class="testimonial-text">
+          Li 5 livros sobre divórcio antes desse. Nenhum deles chegou perto. O Gustavo fala como
+          alguém que realmente entende a dor — não como terapeuta, mas como alguém que esteve lá.
+          Os exercícios são concretos e funcionam de verdade.
+        </p>
+        <div class="testimonial-author">
+          <div class="author-initials">CS</div>
+          <div class="author-info">
+            <strong>Claudia S.</strong>
+            <span>Rio de Janeiro, RJ — Professora</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="testimonial-card fade-in">
+        <span class="testimonial-quote-mark">"</span>
+        <div class="testimonial-stars">★★★★★</div>
+        <p class="testimonial-text">
+          Estava com raiva de Deus depois da separação. O passo 4 sobre fé me trouxe de volta.
+          Não de forma simplista ou clichê — de forma honesta e profunda. Chorei muito, mas
+          foi um choro de cura. Obrigado, Gustavo.
+        </p>
+        <div class="testimonial-author">
+          <div class="author-initials">PA</div>
+          <div class="author-info">
+            <strong>Pedro A.</strong>
+            <span>Belo Horizonte, MG</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="testimonial-card fade-in">
+        <span class="testimonial-quote-mark">"</span>
+        <div class="testimonial-stars">★★★★★</div>
+        <p class="testimonial-text">
+          O capítulo sobre fronteiras salvou meu relacionamento com meus filhos. Eu estava
+          destruindo as conexões mais importantes da minha vida por não saber estabelecer limites.
+          Esse livro vai muito além do divórcio em si.
+        </p>
+        <div class="testimonial-author">
+          <div class="author-initials">AF</div>
+          <div class="author-info">
+            <strong>Ana F.</strong>
+            <span>Porto Alegre, RS — Advogada</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="testimonial-card fade-in">
+        <span class="testimonial-quote-mark">"</span>
+        <div class="testimonial-stars">★★★★★</div>
+        <p class="testimonial-text">
+          Meu divórcio foi há 2 anos. Passei esse tempo todo num buraco. Comprei esse livro sem
+          esperar muito — e foi a melhor decisão que tomei. Em 30 dias fiz mais progresso do que
+          em 2 anos de terapia sozinha. Altamente recomendo.
+        </p>
+        <div class="testimonial-author">
+          <div class="author-initials">LC</div>
+          <div class="author-info">
+            <strong>Luciana C.</strong>
+            <span>Fortaleza, CE — Enfermeira</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════ BONUSES ═══════════════ -->
+<section class="bonuses-section">
+  <div class="container-wide">
+    <div class="bonuses-header fade-in">
+      <span class="section-label" style="display:block;text-align:center">Bônus Exclusivos</span>
+      <h2 class="bonuses-headline">Tudo que você recebe <em>sem custo adicional</em></h2>
+    </div>
+
+    <div class="bonuses-grid">
+      <div class="bonus-card fade-in">
+        <span class="bonus-tag">Bônus Principal #1</span>
+        <span class="bonus-icon">🌟</span>
+        <div class="bonus-name">Método Renascer — Guia Completo de Aplicação</div>
+        <p class="bonus-desc">
+          O manual prático do Método Renascer em formato separado para você acompanhar
+          sua jornada. Inclui fichas de acompanhamento, espaços para reflexão e
+          checklists de progresso para cada letra do método.
+        </p>
+        <div class="bonus-value">Valor individual: <strong>R$ 97</strong> — Incluso gratuitamente</div>
+      </div>
+
+      <div class="bonus-card fade-in">
+        <span class="bonus-tag">Bônus Principal #2</span>
+        <span class="bonus-icon">📅</span>
+        <div class="bonus-name">Plano de 30 Dias — Sua Nova Vida Começa Hoje</div>
+        <p class="bonus-desc">
+          Um plano diário completo com ações específicas, afirmações, exercícios de
+          escrita terapêutica e rituais noturnos. Cada dia tem um foco claro que leva
+          você passo a passo da dor à renovação.
+        </p>
+        <div class="bonus-value">Valor individual: <strong>R$ 67</strong> — Incluso gratuitamente</div>
+      </div>
+    </div>
+
+    <div class="bonus-extras fade-in">
+      <div class="bonus-extra">
+        <span class="bonus-extra-icon">🎵</span>
+        <div class="bonus-extra-title">Playlist de Cura</div>
+        <p class="bonus-extra-desc">Seleção curada de músicas para cada fase da jornada emocional</p>
+      </div>
+      <div class="bonus-extra">
+        <span class="bonus-extra-icon">📝</span>
+        <div class="bonus-extra-title">Diário de Renovação</div>
+        <p class="bonus-extra-desc">Prompts de escrita terapêutica para processar emoções com profundidade</p>
+      </div>
+      <div class="bonus-extra">
+        <span class="bonus-extra-icon">🙏</span>
+        <div class="bonus-extra-title">Orações de Restauração</div>
+        <p class="bonus-extra-desc">21 orações específicas para cada etapa do processo de cura espiritual</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════ COMPARISON ═══════════════ -->
+<section class="comparison-section">
+  <div class="container">
+    <div class="comparison-header fade-in">
+      <span class="section-label" style="display:block;text-align:center">A diferença que faz</span>
+      <h2 class="comparison-headline">Sem o livro vs. Com o livro</h2>
+    </div>
+
+    <div class="comparison-table fade-in">
+      <div class="comparison-col without">
+        <div class="comparison-col-header">Sem o Livro</div>
+        <div class="comparison-items">
+          <div class="comparison-item"><span class="ci-icon">✗</span> Meses ou anos preso na dor</div>
+          <div class="comparison-item"><span class="ci-icon">✗</span> Sem direção clara sobre o que fazer</div>
+          <div class="comparison-item"><span class="ci-icon">✗</span> Culpa e vergonha corroendo por dentro</div>
+          <div class="comparison-item"><span class="ci-icon">✗</span> Identidade perdida e vazia</div>
+          <div class="comparison-item"><span class="ci-icon">✗</span> Medo paralisante do futuro</div>
+          <div class="comparison-item"><span class="ci-icon">✗</span> Relacionamentos prejudicados</div>
+          <div class="comparison-item"><span class="ci-icon">✗</span> Fe e espiritualidade abaladas</div>
+          <div class="comparison-item"><span class="ci-icon">✗</span> Voltando para o mesmo ciclo de dor</div>
+        </div>
+      </div>
+      <div class="comparison-col with">
+        <div class="comparison-col-header">Com o Livro</div>
+        <div class="comparison-items">
+          <div class="comparison-item"><span class="ci-icon" style="color:var(--gold)">✓</span> Processo estruturado de cura em 30 dias</div>
+          <div class="comparison-item"><span class="ci-icon" style="color:var(--gold)">✓</span> 8 passos claros e progressivos</div>
+          <div class="comparison-item"><span class="ci-icon" style="color:var(--gold)">✓</span> Libertação da culpa com método comprovado</div>
+          <div class="comparison-item"><span class="ci-icon" style="color:var(--gold)">✓</span> Nova identidade forte e autêntica</div>
+          <div class="comparison-item"><span class="ci-icon" style="color:var(--gold)">✓</span> Visão clara e empolgante do futuro</div>
+          <div class="comparison-item"><span class="ci-icon" style="color:var(--gold)">✓</span> Fronteiras saudáveis e relações melhores</div>
+          <div class="comparison-item"><span class="ci-icon" style="color:var(--gold)">✓</span> Reconexão espiritual profunda</div>
+          <div class="comparison-item"><span class="ci-icon" style="color:var(--gold)">✓</span> Um novo começo de verdade</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════ GUARANTEE ═══════════════ -->
+<section class="guarantee-section">
+  <div class="container">
+    <div class="guarantee-box fade-in">
+      <span class="guarantee-icon">🛡️</span>
+      <h2 class="guarantee-headline">Garantia Total de 7 Dias</h2>
+      <p class="guarantee-text">
+        Leia o livro completo, aplique os exercícios, experimente o Método Renascer.
+        Se por qualquer motivo você achar que não foi feito para você, basta me enviar
+        um e-mail em até 7 dias após a compra e eu devolverei 100% do seu dinheiro —
+        sem perguntas, sem burocracia, sem demora.
+      </p>
+      <p class="guarantee-text">
+        Eu acredito tanto nesse método que estou disposto a assumir todo o risco por você.
+        Seu único risco é continuar onde está agora.
+      </p>
+      <div class="guarantee-note">— Gustavo Vargas Demestri — Garantia Incondicional</div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════ FAQ ═══════════════ -->
+<section class="faq-section">
+  <div class="container">
+    <div class="faq-header fade-in">
+      <span class="section-label" style="display:block;text-align:center">Perguntas frequentes</span>
+      <h2 class="faq-headline">Ainda tem dúvidas? Entendemos.</h2>
+    </div>
+
+    <div class="faq-list fade-in">
+      <div class="faq-item">
+        <div class="faq-question">
+          Este livro é para homens e mulheres? <span class="faq-arrow">▼</span>
+        </div>
+        <div class="faq-answer">
+          <p>Sim. A dor do divórcio não tem gênero. O livro foi escrito para qualquer pessoa que esteja passando pela separação — independente de gênero, idade ou quanto tempo faz desde o divórcio. Os princípios do Método Renascer são universais.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-question">
+          Funciona mesmo que meu divórcio tenha sido há muito tempo? <span class="faq-arrow">▼</span>
+        </div>
+        <div class="faq-answer">
+          <p>Sim. Muitos leitores compraram o livro anos depois do divórcio — e descobriram que ainda carregavam traumas não processados que estavam sabotando suas vidas e relacionamentos. Nunca é tarde para começar a cura.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-question">
+          Preciso ser cristão para aproveitar o livro? <span class="faq-arrow">▼</span>
+        </div>
+        <div class="faq-answer">
+          <p>Não. Apesar de o livro abordar espiritualidade e fé, ele foi escrito de forma aberta e respeitosa para pessoas de diferentes crenças ou mesmo sem religião. O foco espiritual é opcional — os outros 7 passos funcionam de forma completamente independente.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-question">
+          Em quanto tempo recebo o livro após a compra? <span class="faq-arrow">▼</span>
+        </div>
+        <div class="faq-answer">
+          <p>O acesso é imediato. Assim que o pagamento for confirmado, você recebe um e-mail com o link para baixar o e-book em PDF — compatível com qualquer dispositivo: celular, tablet, computador ou e-reader.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-question">
+          Preciso ter tempo livre para aplicar o Plano de 30 Dias? <span class="faq-arrow">▼</span>
+        </div>
+        <div class="faq-answer">
+          <p>O Plano foi desenhado para pessoas ocupadas. A maioria das atividades leva entre 10 e 20 minutos por dia. O importante não é a duração — é a consistência. Mesmo que você pule algum dia, basta continuar no dia seguinte.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-question">
+          E se eu já estiver em terapia? O livro ainda vale a pena? <span class="faq-arrow">▼</span>
+        </div>
+        <div class="faq-answer">
+          <p>O livro é um complemento excelente à terapia — não um substituto. Vários leitores relatam que usaram o material do livro como base para suas sessões, acelerando muito o processo terapêutico. O Gustavo inclusive incentiva a terapia sempre que possível.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════ URGENCY BAR ═══════════════ -->
+<div class="urgency-bar">
+  ⏰ Oferta especial de lançamento — <strong>Bônus exclusivos inclusos</strong> apenas para as primeiras compras
+</div>
+
+<!-- ═══════════════ FINAL CTA ═══════════════ -->
+<section class="cta-section" id="cta">
+  <div class="container">
+    <div class="cta-super">Comece sua jornada hoje</div>
+    <h2 class="cta-headline">
+      Você merece mais do que<br>
+      <em>sobreviver ao divórcio.</em><br>
+      Você merece florescer.
+    </h2>
+    <p class="cta-sub">
+      Cada dia que passa sem um mapa é mais um dia preso na dor.
+      O momento de começar sua reconstrução é agora.
+    </p>
+
+    <div class="pricing-box">
+      <span class="pricing-tag">Oferta especial de lançamento</span>
+      <div class="price-was">De R$ 197,00</div>
+      <div class="price-now">R$ 47</div>
+      <div class="price-note">Pagamento único • Acesso imediato e vitalício</div>
+      <div class="price-includes">
+        <div class="price-include-item">
+          <div class="pi-check">✓</div>
+          <span>E-book completo: Recomeçar Depois do Divórcio</span>
+        </div>
+        <div class="price-include-item">
+          <div class="pi-check">✓</div>
+          <span>Bônus: Guia Completo do Método Renascer</span>
+        </div>
+        <div class="price-include-item">
+          <div class="pi-check">✓</div>
+          <span>Bônus: Plano de 30 Dias de Transformação</span>
+        </div>
+        <div class="price-include-item">
+          <div class="pi-check">✓</div>
+          <span>Bônus: Playlist de Cura + Diário de Renovação</span>
+        </div>
+        <div class="price-include-item">
+          <div class="pi-check">✓</div>
+          <span>Bônus: 21 Orações de Restauração</span>
+        </div>
+        <div class="price-include-item">
+          <div class="pi-check">✓</div>
+          <span>Garantia de satisfação por 7 dias</span>
+        </div>
+      </div>
+      <a href="#" class="btn-primary" style="width:100%;text-align:center;display:block">
+        Quero Começar Minha Jornada Agora →
+      </a>
+    </div>
+
+    <div class="cta-trust-icons">
+      <div class="trust-icon"><span class="trust-icon-symbol">🔒</span> Pagamento Seguro</div>
+      <div class="trust-icon"><span class="trust-icon-symbol">⚡</span> Acesso Imediato</div>
+      <div class="trust-icon"><span class="trust-icon-symbol">🛡️</span> Garantia 7 Dias</div>
+      <div class="trust-icon"><span class="trust-icon-symbol">📱</span> Leia em Qualquer Dispositivo</div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════ FOOTER ═══════════════ -->
+<footer class="footer">
+  <div class="footer-title">Recomeçar Depois do Divórcio</div>
+  <div class="footer-author">por Gustavo Vargas Demestri</div>
+  <div class="footer-links">
+    <a href="#" class="footer-link">Política de Privacidade</a>
+    <a href="#" class="footer-link">Termos de Uso</a>
+    <a href="#" class="footer-link">Política de Reembolso</a>
+    <a href="mailto:contato@recomecarlivro.com.br" class="footer-link">Contato</a>
+  </div>
+  <div class="footer-copy">
+    © 2026 Recomeçar Depois do Divórcio. Todos os direitos reservados.<br>
+    Este produto é distribuído digitalmente. Os resultados podem variar de pessoa para pessoa.
+  </div>
+</footer>
+
+<script>
+  // Sticky header
+  const stickyHeader = document.getElementById('stickyHeader');
+  window.addEventListener('scroll', () => {
+    if (window.scrollY > 600) {
+      stickyHeader.classList.add('visible');
+    } else {
+      stickyHeader.classList.remove('visible');
+    }
+  });
+
+  // Fade in on scroll
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('visible');
+      }
+    });
+  }, { threshold: 0.1, rootMargin: '0px 0px -50px 0px' });
+
+  document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+
+  // FAQ accordion
+  document.querySelectorAll('.faq-question').forEach(question => {
+    question.addEventListener('click', () => {
+      const item = question.parentElement;
+      const isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('open'));
+      if (!isOpen) item.classList.add('open');
+    });
+  });
+
+  // Animated counters
+  function animateCounter(el, target, suffix = '') {
+    let current = 0;
+    const step = target / 60;
+    const timer = setInterval(() => {
+      current = Math.min(current + step, target);
+      el.textContent = (target >= 1000
+        ? '+' + Math.floor(current / 1000).toLocaleString('pt-BR') + '.000'
+        : Math.floor(current)) + suffix;
+      if (current >= target) clearInterval(timer);
+    }, 16);
+  }
+
+  const proofObserver = new IntersectionObserver((entries) => {
+    if (entries[0].isIntersecting) {
+      proofObserver.disconnect();
+      document.querySelectorAll('.proof-number').forEach(el => {
+        const text = el.textContent;
+        if (text.includes('12.000')) animateCounter(el, 12000);
+        else if (text.includes('4.9')) { el.textContent = '4.9★'; }
+        else if (text.includes('8')) { let n = 0; const t = setInterval(() => { n++; el.textContent = n; if (n >= 8) clearInterval(t); }, 120); }
+        else if (text.includes('30')) { let n = 0; const t = setInterval(() => { n++; el.textContent = n; if (n >= 30) clearInterval(t); }, 50); }
+        else if (text.includes('100%')) { el.textContent = '100%'; }
+      });
+    }
+  }, { threshold: 0.5 });
+
+  const proofBar = document.querySelector('.proof-bar');
+  if (proofBar) proofObserver.observe(proofBar);
+</script>
+</body>
+</html>
